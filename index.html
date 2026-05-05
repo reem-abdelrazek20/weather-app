@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="css.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="logo">
+      <img src="./assets/images/logo.svg" alt="logo" />
+    </div>
+
+    <div class="actions">
+      <button class="units-btn">Units</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="search-part">
+      <div class="search">
+        <h1>How's the sky looking today?</h1>
+
+        <div class="search-box">
+          <div class="search-form">
+            <input type="text" id="cityInput" placeholder="Search for a city, e.g., New York" />
+
+            <img class="search-icon" src="./assets/images/icon-search.svg" alt="Search Icon" />
+
+            <button class="search-btn" id="searchBtn">
+              Search
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="body-app">
+      <!-- left part -->
+      <div class="left-part">
+        <div class="inf-today">
+          <div>
+            <h2 id="nameCity"></h2>
+            <div>
+              <p id="date"></p>
+              <p id="clock"></p>
+
+            </div>
+          </div>
+
+          <div class="temp" id="temp"></div>
+        </div>
+
+        <div class="inf">
+          <div class="card">
+            <span>
+              <p>feels Like</p>
+              <p id="feelsLike"></p>
+            </span>
+          </div>
+          <div class="card">
+            <span>
+              <p>Humidity</p>
+              <p id="humidity"></p>
+            </span>
+          </div>
+          <div class="card">
+            <p>precipitation</p>
+              <p id="precipitation"></p>
+          </div>
+          <div class="card">
+            <p>wind</p>
+              <p id="wind"></p>
+          </div>
+        </div>
+        <div id="daily">
+          <div class="daily">
+            <div class="day-card"> <span></span></div>
+            <div class="day-card"> <span></span></div>
+            <div class="day-card"> <span></span></div>
+            <div class="day-card"> <span></span></div>
+            <div class="day-card"> <span></span></div>
+            <div class="day-card"> <span></span></div>
+            <div class="day-card"> <span></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- right part -->
+      <div class="right-part">
+        <h3>Hourly forecast</h3>
+        <ul id="hourly">
+
+        </ul>
+        
+      </div>
+    </section>
+  </main>
+
+  <footer class="attribution">
+    Challenge by
+    <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">reem</a>.
+  </footer>
+
+  <script src="js.js"></script>
+</body>
+
+</html>

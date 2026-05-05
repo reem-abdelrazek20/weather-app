@@ -1,0 +1,210 @@
+@import url("https://fonts.googleapis.com/css2?family=Red+Hat+Text&display=swap");
+
+:root {
+  --neutral-900: hsl(243, 96%, 9%);
+  --neutral-0: hsl(0, 0%, 100%);
+  --blue-500: hsl(233, 67%, 56%);
+  --blue-700: hsl(248, 70%, 36%);
+}
+
+body {
+  margin: 0;
+  background-color: var(--neutral-900);
+  color: var(--neutral-0);
+  font-family: "Red Hat Text", sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo img {
+  width: 150px;
+}
+
+.units-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  padding: 8px 15px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.units-btn:hover {
+  background-color: var(--blue-700);
+}
+
+section {
+  display: flex;
+  gap: 25px;
+}
+
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.search-box {
+  width: 100%;
+  max-width: 500px;
+  margin-top: 20px;
+}
+
+.search-form {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-form input {
+  width: 100%;
+  padding: 10px 50px 10px 45px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-form input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  pointer-events: none;
+}
+
+.search-btn {
+  margin-left: 10px;
+  height: 100%;
+  border: none;
+  background-color: var(--blue-500);
+  padding: 10px 15px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  background-color: var(--blue-700);
+}
+
+
+.body-app {
+  margin-top: 20px;
+  display: flex;
+}
+
+.left-part {
+  flex: 2;
+}
+
+.left-part .inf-today {
+background-image: url(../assets/images/bg-today-large.svg);
+    background-size: cover;
+    background-position: center;
+    width: auto;
+    padding: 40px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    min-height: 250px;
+}
+.left-part h2 {
+  white-space: nowrap;
+}
+.left-part p {
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+.temp {
+  font-size: 100px;
+  font-weight: bold;
+}
+.inf{
+ display: flex;
+  gap: 15px;
+  margin: 20px 0 30px;
+}
+.inf .card{
+   flex: 1;
+  background: #252547;
+  padding: 20px;
+  border-radius: 18px;
+  font-size: 18px;  text-align: center;
+
+}
+.inf .card span {
+  display: block;
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: lighter;
+  white-space: nowrap;
+
+}
+.daily {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.day-card {
+  background: #252547;
+  padding: 10px;
+  border-radius: 18px;
+  text-align: center;
+ 
+}
+
+.day-card span {
+  font-size: 16px;
+  display: block;
+  margin-top: 15px;
+}
+
+ 
+.right-part{
+  flex: 1;
+  background: #252547;
+  padding: 15px;
+  border-radius: 25px;
+}
+.right-part h3 {
+  margin-bottom: 20px;
+}
+ ul {margin: 0;
+    padding: 0;}
+.hour-item {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.attribution {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
